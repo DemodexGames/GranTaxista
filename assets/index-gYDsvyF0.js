@@ -5223,7 +5223,8 @@ void main() {
       background: linear-gradient(#ffd23a, #e8a020); color: #1a0d26; border: 2px solid #000; box-shadow: 3px 3px 0 #000;
       font: bold 13px 'Courier New', monospace; letter-spacing: 1px; text-transform: uppercase; }
     #pwa-install { right: max(14px, env(safe-area-inset-right)); top: max(12px, env(safe-area-inset-top)); display: none; }
-    #demodex-more-games { left: max(14px, env(safe-area-inset-left)); bottom: max(12px, env(safe-area-inset-bottom)); }
+    #demodex-more-games { left: max(14px, env(safe-area-inset-left)); bottom: max(12px, env(safe-area-inset-bottom));
+      background: transparent; color: #000; border: 1px solid #fff; box-shadow: none; }
     #pwa-install.visible { display: flex; }
     .menu-external-button:hover { filter: brightness(1.1); }
     .menu-external-button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
